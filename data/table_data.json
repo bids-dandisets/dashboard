@@ -527,7 +527,7 @@
   },
   {
     "Dandiset ID": "000971<br><a href=\"https://dandiarchive.org/dandiset/000971\"><img src=\"https://raw.githubusercontent.com/dandi/dandi-archive/master/web/public/favicon.ico\" width=\"16\" height=\"16\"/></a><br>[![](https://img.shields.io/badge/Source-blue?logo=github)](https://github.com/dandisets/000971)<br>[![](https://img.shields.io/badge/BIDS-blue?logo=github)](https://github.com/bids-dandisets//000971)<br>[![](https://img.shields.io/badge/Sanitized-blue?logo=github)](https://github.com/bids-dandisets//000971/tree/basic_sanitization)",
-    "Dandiset<br>Modalities": "beh<br>ogen",
+    "Dandiset<br>Modalities": "ogen<br>beh",
     "`nwb2bids`<br>Version": "`v0.13.0`",
     "Status<br>(Unsanitized)": "Session(s): 117/3359 (3.5%)<br>NWB file(s): 117",
     "`nwb2bids`<br>Notifications<br>(Unsanitized)": "[\u274c237 Errors](https://github.com/bids-dandisets//000971/blob/draft/.nwb2bids/datetime-20260421161429_notifications.json)",
